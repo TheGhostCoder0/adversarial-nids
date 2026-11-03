@@ -1,0 +1,22 @@
+# Dataset: never commit
+data/
+*.csv
+
+# Model weights and checkpoints
+*.pt
+*.pth
+checkpoints/
+
+# Secrets (Kaggle / GitHub tokens)
+kaggle.json
+.env
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/

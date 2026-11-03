@@ -1,0 +1,8 @@
+# PyTorch is not listed here on purpose: install it for your platform from pytorch.org.
+# Colab already has torch and everything below except kagglehub.
+numpy
+pandas
+scikit-learn
+matplotlib
+kagglehub
+ipykernel
