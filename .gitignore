@@ -1,6 +1,7 @@
 # Dataset: never commit
 data/
 *.csv
+!results/*.csv
 
 # Model weights and checkpoints
 *.pt
