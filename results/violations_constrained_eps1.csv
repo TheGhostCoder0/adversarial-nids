@@ -1,0 +1,8 @@
+constraint,n_violating,frac_violating
+frozen_changed,0,0.0
+decreased_monotonic,0,0.0
+non_integer,0,0.0
+out_of_bounds,0,0.0
+derived_inconsistent,0,0.0
+invalid_one_hot,0,0.0
+any,0,0.0

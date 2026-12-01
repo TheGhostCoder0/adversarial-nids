@@ -1,0 +1,8 @@
+constraint,n_violating,frac_violating
+frozen_changed,42928,1.0
+decreased_monotonic,42928,1.0
+non_integer,42928,1.0
+out_of_bounds,42928,1.0
+derived_inconsistent,42928,1.0
+invalid_one_hot,42928,1.0
+any,42928,1.0
